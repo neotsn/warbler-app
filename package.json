@@ -15,20 +15,23 @@
     "@passport-js/passport-twitter": "^1.0.10",
     "@superfaceai/passport-twitter-oauth2": "^1.2.4",
     "@twitter-api-v2/plugin-token-refresher": "^1.0.0",
-    "concurrently": "^10.0.6",
+    "concurrently": "^10.0.7",
     "cors": "^2.8.6",
-    "dotenv": "^17.4.2",
-    "express": "5.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
     "express-session": "^1.19.0",
     "font-awesome": "^4.7.0",
     "http": "^0.0.1-security",
     "nodemon": "^3.1.14",
     "oauth": "^0.10.2",
-    "openpgp": "^6.3.1",
+    "openpgp": "^6.3.3",
     "passport": "^0.7.0",
-    "socket.io": "^4.8.3",
-    "twitter-api-v2": "^1.29.0",
+    "socket.io": "^4.8.4",
+    "twitter-api-v2": "^1.31.0",
     "twitter-lite": "^1.1.0",
     "twitter-text": "^3.1.0"
+  },
+  "allowScripts": {
+    "core-js@2.6.12": true
   }
 }
